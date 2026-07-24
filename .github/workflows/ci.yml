@@ -2,8 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main, master, claude/sweet-edison-JUNfW ]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
